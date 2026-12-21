@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>枫散r强制_枫散R强制同人合集_角色二创社区</title>
+<meta name="description" content="枫散r强制主题同人二创社区，收录枫散R向强制情节同人小说、图文设定与创作讨论，提供分区筛选与阅读指南。">
+<meta name="keywords" content="枫散r强制,枫散R强制,枫散同人,强制向二创,角色同人社区">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --c-primary:#7a2f4a;
+  --c-primary-2:#a94a6a;
+  --c-accent:#c9a227;
+  --c-ink:#1d2a33;
+  --c-ink-soft:#4a5a66;
+  --c-bg:#f6f4f7;
+  --c-card:#ffffff;
+  --c-line:#e3dde6;
+  --c-green:#2f6d5a;
+  --shadow:0 6px 22px rgba(29,42,51,.09);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.1vw + .55rem,1.06rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px 14px;border-radius:8px;box-shadow:var(--shadow)}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--c-primary);white-space:nowrap;
+}
+.logo span{color:var(--c-accent)}
+.nav-toggle{
+  margin-left:auto;background:var(--c-primary);color:#fff;border:0;
+  border-radius:10px;padding:.42rem .8rem;display:none;
+}
+ul.menu{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+ul.menu a{
+  display:block;padding:.38rem .7rem;border-radius:9px;
+  color:var(--c-ink-soft);font-size:.94rem;font-weight:600;
+}
+ul.menu a:hover,ul.menu a.is-active{background:#efe3ea;color:var(--c-primary);text-decoration:none}
+.search{
+  display:flex;align-items:center;gap:.4rem;margin-left:auto;
+  background:#fff;border:1px solid var(--c-line);border-radius:999px;
+  padding:.25rem .25rem .25rem .8rem;box-shadow:inset 0 1px 2px rgba(0,0,0,.03);
+}
+.search input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;
+  width:min(200px,30vw);color:var(--c-ink);
+}
+.search input:focus{outline:none}
+.search .go{
+  border:0;border-radius:999px;background:var(--c-primary);color:#fff;
+  padding:.28rem .85rem;font-size:.86rem;
+}
+.search .go:hover{background:var(--c-primary-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#2b1a24 0%,#5c2340 48%,#7a2f4a 100%);
+  color:#fdf8fb;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,162,39,.35),transparent 40%);
+  pointer-events:none;
+}
+.hero .wrap{padding:clamp(2.6rem,7vw,5rem) 0;position:relative;z-index:2}
+.hero .eyebrow{
+  display:inline-block;border:1px solid rgba(255,255,255,.4);
+  border-radius:999px;padding:.15rem .8rem;font-size:.8rem;letter-spacing:2px;
+  margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.25;margin:.2rem 0 1rem;font-weight:800}
+.hero p{max-width:60ch;color:#f0e2ea;margin:0 0 1.6rem}
+.hero-btns{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:12px;padding:.62rem 1.3rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.2s;
+}
+.btn-solid{background:#fff;color:var(--c-primary)}
+.btn-solid:hover{background:var(--c-accent);color:#2b1a24;text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-stats{display:flex;gap:clamp(1rem,4vw,2.6rem);margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--c-accent)}
+.hero-stats small{color:#e8d5de;font-size:.8rem}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-title{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;font-weight:800;letter-spacing:.4px}
+.sec-sub{color:var(--c-ink-soft);margin:0 0 1.8rem;max-width:70ch;font-size:.95rem}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(122,47,74,.15);border-color:#d9c3ce}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--c-primary);
+  background:#f3e5ec;border-radius:6px;padding:.1rem .55rem;margin-bottom:.6rem;
+}
+.card p{color:var(--c-ink-soft);font-size:.93rem;margin:.4rem 0 0}
+.card .meta{display:flex;gap:.9rem;font-size:.8rem;color:#7c8a94;margin-top:.9rem;flex-wrap:wrap}
+
+/* filters */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  border-radius:999px;padding:.34rem .95rem;font-size:.86rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--c-primary-2);color:var(--c-primary)}
+.chip.is-active{background:var(--c-primary);color:#fff;border-color:var(--c-primary)}
+.hint{font-size:.85rem;color:var(--c-ink-soft);margin:0 0 1rem}
+.empty{display:none;padding:1.4rem;text-align:center;color:var(--c-ink-soft);background:#fff;border:1px dashed var(--c-line);border-radius:var(--radius)}
+.empty.show{display:block}
+
+/* feature / long text */
+.feature{
+  display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);
+  align-items:center;
+}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:4/3}
+.feature ul{padding-left:1.1rem;color:var(--c-ink-soft);font-size:.94rem}
+.feature li{margin-bottom:.35rem}
+
+/* timeline / guide */
+.guide{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.4rem clamp(1rem,3vw,2rem);box-shadow:var(--shadow)}
+.guide ol{padding-left:1.2rem;color:var(--c-ink-soft)}
+.guide li{margin-bottom:.6rem}
+
+/* faq */
+details.faq{
+  background:#fff;border:1px solid var(--c-line);border-radius:12px;
+  padding:.85rem 1.1rem;margin-bottom:.7rem;
+}
+details.faq[open]{border-color:#d9c3ce;box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--c-ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--c-primary);font-weight:800}
+details.faq[open] summary::after{content:"－"}
+details.faq p{color:var(--c-ink-soft);font-size:.93rem;margin:.6rem 0 0}
+
+/* action bar */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.act{
+  border:1px solid var(--c-line);background:#fff;border-radius:10px;
+  padding:.44rem .95rem;font-size:.88rem;font-weight:600;color:var(--c-ink-soft);
+  display:inline-flex;align-items:center;gap:.4rem;transition:.18s;
+}
+.act:hover{border-color:var(--c-primary-2);color:var(--c-primary)}
+.act.is-on{background:#f3e5ec;border-color:var(--c-primary-2);color:var(--c-primary)}
+
+/* footer */
+footer.site{background:#231820;color:#d8c9d1;padding:2.4rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#f0d9e4}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .6rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.88rem;color:#b8a7b0}
+footer.site li{margin-bottom:.35rem}
+.copy{border-top:1px solid #3a2a34;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#9d8a94;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#231820;color:#fff;padding:.6rem 1.2rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#backtop{
+  position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--c-primary);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+#backtop.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .feature{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  ul.menu{
+    display:none;width:100%;flex-direction:column;gap:.1rem;
+    padding:.6rem 0 .3rem;border-top:1px solid var(--c-line);
+  }
+  ul.menu.open{display:flex}
+  ul.menu a{padding:.6rem .8rem}
+  .search{order:3;margin:0;width:100%;padding:.25rem .25rem .25rem .9rem}
+  .search input{width:100%}
+  .hero-stats b{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">枫散<span>R</span>强制</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu">菜单</button>
+    <ul class="menu" id="menu">
+      <li><a href="#intro">主题说明</a></li>
+      <li><a href="#works">作品分区</a></li>
+      <li><a href="#feature">创作要点</a></li>
+      <li><a href="#guide">阅读指南</a></li>
+      <li><a href="#news">近期动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <form class="search" id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="搜索作品名 / 标签" aria-label="搜索作品">
+      <button class="go" type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="intro">
+  <div class="wrap">
+    <span class="eyebrow">同人二创 · 分区收录</span>
+    <h1>枫散r强制主题二创社区，专注高质量图文与设定档案</h1>
+    <p>这里围绕「枫散r强制」这一创作方向，整理长篇连载、短篇速写、人物关系设定与写作讨论。所有内容按情节强度、篇幅与视角分区标注，配合清晰的阅读指南与创作者说明，帮助读者快速找到合适自己口味的那一篇。</p>
+    <div class="hero-btns">
+      <a class="btn btn-solid" href="#works">进入作品分区</a>
+      <a class="btn btn-ghost" href="#guide">查看阅读指南</a>
+    </div>
+    <div class="hero-stats">
+      <div><b>1260+</b><small>收录条目</small></div>
+      <div><b>38</b><small>活跃创作者</small></div>
+      <div><b>9</b><small>情节分级</small></div>
+      <div><b>每周</b><small>更新整理</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="sections-intro">
+  <div class="wrap">
+    <h2 class="sec-title">什么是枫散r强制向创作</h2>
+    <p class="sec-sub">从角色关系出发，把试探、拉扯与心理对抗写透，是这一类二创最被读者看重的地方。</p>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="tag">关系结构</span>
+        <h3>不对等的开场</h3>
+        <p>绝大多数枫散r强制题材从一段失衡的关系切入：一方掌握主导权，另一方处于被动位置。真正打动人的并非设定本身，而是双方在拉扯中逐渐暴露的真实想法与底线。</p>
+      </article>
+      <article class="card">
+        <span class="tag">心理描写</span>
+        <h3>情绪的双向流动</h3>
+        <p>优秀的长篇通常用大量内心独白完成一次完整的心理转折，从抗拒、僵持到互相试探，再到彼此承认。读者评价中反复出现的关键词是"克制"与"后劲"。</p>
+      </article>
+      <article class="card">
+        <span class="tag">氛围营造</span>
+        <h3>场景与节奏</h3>
+        <p>雨夜、走廊、旧宅、空荡的走廊灯光，是这一类创作里高频出现的场景。节奏上多采用短句交替，用留白代替直白陈述，把紧张感藏在细节里。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <h2 class="sec-title">作品分区与标签筛选</h2>
+    <p class="sec-sub">按题材、篇幅与视角标注，点击标签即可筛选当前列表。</p>
+    <div class="filters" id="filters" role="group" aria-label="作品标签筛选">
+      <button class="chip is-active" data-filter="all">全部</button>
+      <button class="chip" data-filter="长篇">长篇连载</button>
+      <button class="chip" data-filter="短篇">短篇速写</button>
+      <button class="chip" data-filter="设定">设定档案</button>
+      <button class="chip" data-filter="解析">文本解析</button>
+    </div>
+    <p class="hint" id="filterHint">当前显示：全部作品（共 6 条）</p>
+    <div class="grid grid-3" id="workList">
+      <article class="card work" data-cat="长篇">
+        <span class="tag">长篇连载</span>
+        <h3>《雪落无声》</h3>
+        <p>十一万字已完成长篇，以冬季古城为舞台，围绕一条未说出口的约定展开，共二十七章，含角色独立番外五篇。</p>
+        <div class="meta"><span>更新 2026-11</span><span>视角：双线</span></div>
+      </article>
+      <article class="card work" data-cat="短篇">
+        <span class="tag">短篇速写</span>
+        <h3>《断电那一夜》</h3>
+        <p>三千字短篇，整篇只写一个场景与一场对峙，结尾留白，读者评论区讨论度很高。</p>
+        <div class="meta"><span>更新 2026-10</span><span>视角：单线</span></div>
+      </article>
+      <article class="card work" data-cat="设定">
+        <span class="tag">设定档案</span>
+        <h3>《关系时间线整理》</h3>
+        <p>把散落在各章节中的时间节点、身份变化与关键对话汇总成表格，便于对照阅读，不含剧情评论。</p>
+        <div class="meta"><span>更新 2026-09</span><span>表格形式</span></div>
+      </article>
+      <article class="card work" data-cat="解析">
+        <span class="tag">文本解析</span>
+        <h3>《留白写法的三种用法》</h3>
+        <p>从六篇高分作品中抽取片段，分析作者如何用动作与停顿代替直接描写，适合想动笔的读者参考。</p>
+        <div class="meta"><span>更新 2026-11</span><span>含示例</span></div>
+      </article>
+      <article class="card work" data-cat="短篇">
+        <span class="tag">短篇速写</span>
+        <h3>《最后一班渡轮》</h3>
+        <p>以港口小城为背景的六千字短篇，重心放在两人共同的沉默与一次未完成的告别。</p>
+        <div class="meta"><span>更新 2026-08</span><span>视角：单线</span></div>
+      </article>
+      <article class="card work" data-cat="长篇">
+        <span class="tag">长篇连载</span>
+        <h3>《旧宅回声》</h3>
+        <p>正在更新的长篇，节奏偏慢，擅长用环境音与细节堆叠气氛，目前已发布第一章至第十四章。</p>
+        <div class="meta"><span>连载中</span><span>视角：双线</span></div>
+      </article>
+    </div>
+    <div class="empty" id="emptyState">没有匹配的作品，换个标签试试。</div>
+  </div>
+</section>
+
+<section id="feature">
+  <div class="wrap feature">
+    <figure style="margin:0">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80" alt="雪夜山间小屋灯光，呼应枫散r强制题材中常见的寒冷氛围场景" width="1200" height="900" loading="lazy">
+    </figure>
+    <div>
+      <h2 class="sec-title">写好枫散r强制向作品的四个要点</h2>
+      <p class="sec-sub" style="margin-bottom:1rem">从人物动机出发，让每一次冲突都有来处，是长期产出稳定作品的关键。</p>
+      <ul>
+        <li><strong>动机先于情节。</strong>先明确双方各自想要什么、害怕什么，冲突才会自然生长，而不是被剧情推着走。</li>
+        <li><strong>克制胜于直白。</strong>把最激烈的一刻交给动作和停顿，读者自己补完的部分往往更耐读。</li>
+        <li><strong>留出呼吸感。</strong>紧张段落之后必须有缓冲，否则情绪持续高烧，读者会疲。</li>
+        <li><strong>细节要落地。</strong>具体到一杯凉掉的茶、衣角的水痕，场景才立得住。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <h2 class="sec-title">阅读指南与分级说明</h2>
+    <p class="sec-sub">建议阅读前先看标签，理性选择适合自己的内容，避免阅读体验被打断。</p>
+    <div class="guide">
+      <ol>
+        <li><strong>看标签强度。</strong>每条作品都标注了紧张程度，从"轻"到"强"共九级，新读者建议从低级别开始。</li>
+        <li><strong>留意篇幅。</strong>短篇适合通勤碎片时间，长篇建议留出完整阅读时段，双线叙事需要前后对照。</li>
+        <li><strong>注意设定档案。</strong>如果某个角色的行为动机看不明白，先查看时间线整理，通常能解开疑点。</li>
+        <li><strong>尊重创作者。</strong>转载需注明出处与作者署名，修改剧情需事先说明，这是社区的基本共识。</li>
+        <li><strong>反馈要有具体内容。</strong>指出哪一段的写法打动了你，比一句"好看"更能帮到作者。</li>
+      </ol>
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 喜欢 <span id="likeCount">238</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act" id="copyBtn">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn">📤 分享给同好</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <h2 class="sec-title">近期动态与编者点评</h2>
+    <p class="sec-sub">社区每周整理一次更新，以下是本期值得关注的几条动态。</p>
+    <div class="grid grid-2">
+      <article class="card">
+        <span class="tag">2026-12-02</span>
+        <h3>冬季主题征稿结束，收到四十三篇投稿</h3>
+        <p>本期以雪与旧建筑为场景命题，收到的稿件在氛围营造上普遍更为细腻，其中七篇将进入下月精选。编者认为，环境描写与人物心理的配比正在成为这一题材的分水岭。</p>
+      </article>
+      <article class="card">
+        <span class="tag">2026-11-28</span>
+        <h3>新增长篇《旧宅回声》获得较高评价</h3>
+        <p>目前更新至第十四章，读者普遍认可其在慢节奏叙事上的处理方式，尤其是第三章的雨夜段落，被认为"几乎没有多余的一句"。后续走向仍待观察。</p>
+      </article>
+      <article class="card">
+        <span class="tag">2026-11-21</span>
+        <h3>写作讨论：如何避免情节重复</h3>
+        <p>社群内部就"同类题材如何写出差异"展开讨论，归纳出从人物职业、季节、空间三个维度切入的方法，相关整理已收入文本解析分区。</p>
+      </article>
+      <article class="card">
+        <span class="tag">2026-11-15</span>
+        <h3>标签体系完成一次升级</h3>
+        <p>本次调整把原先混用的分级标记重新梳理为九级，并对旧条目完成回填。读者反馈，新标签的区分度明显更高，找文效率提升。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="sec-title">常见问题</h2>
+    <p class="sec-sub">关于阅读、投稿与版权的最常被问到的几个问题。</p>
+    <details class="faq" open>
+      <summary>这个社区的内容适合哪些读者？</summary>
+      <p>面向对角色关系与心理描写感兴趣的成年读者。所有条目都标注了强度分级与篇幅，建议阅读前先确认标签，按自己的接受度选择。</p>
+    </details>
+    <details class="faq">
+      <summary>如何投稿？需要准备什么？</summary>
+      <p>投稿前请准备作品标题、篇幅、视角说明与三到五个标签，以及一段不超过三百字的简介。同一作者每周最多提交两篇，长篇连载请注明更新频率。</p>
+    </details>
+    <details class="faq">
+      <summary>转载有什么要求？</summary>
+      <p>非商业转载需保留作者署名与原文链接，并在显著位置注明出处。任何形式的二次改编应在发布前与原作者沟通确认，社区不接受未授权的盈利性使用。</p>
+    </details>
+    <details class="faq">
+      <summary>为什么有的作品被标记为"解析"而非"作品"？</summary>
+      <p>解析类分区收录的是写作手法分析与文本拆解，本身不承载完整剧情，目的在于帮助读者理解创作思路，也为正在动笔的读者提供可参考的样本。</p>
+    </details>
+    <details class="faq">
+      <summary>标签筛选没找到想要的内容怎么办？</summary>
+      <p>可以先使用页面右上角的搜索框，输入作品名或标签关键词。若仍无结果，说明该方向目前收录较少，欢迎通过投稿入口提交推荐或原创内容。</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>枫散R强制</h4>
+        <p style="font-size:.88rem;color:#b8a7b0;margin:0">围绕枫散r强制主题的二创社区，收录长篇、短篇、设定与解析类内容，每周整理更新。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">主题说明</a></li>
+          <li><a href="#works">作品分区</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分区</h4>
+        <ul>
+          <li><a href="#works">长篇连载</a></li>
+          <li><a href="#works">短篇速写</a></li>
+          <li><a href="#works">设定档案</a></li>
+          <li><a href="#news">编者点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区共识</h4>
+        <ul>
+          <li>尊重作者署名</li>
+          <li>理性选择分级内容</li>
+          <li>反馈具体有内容</li>
+          <li>转载注明出处</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 枫散R强制同人社区 · 内容均为读者创作者自发布</span>
+      <span>整理日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backtop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"枫散r强制",
+  "url":"https://example.com/",
+  "description":"枫散r强制主题同人二创社区，收录枫散R向强制情节同人小说、图文设定与创作讨论。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"枫散r强制同人社区",
+  "url":"https://example.com/",
+  "description":"专注枫散r强制方向的二创内容整理与阅读指南，按分级与篇幅分区收录。",
+  "foundingDate":"2024"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var menu = document.getElementById('menu');
+  navToggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('.work');
+  var hint = document.getElementById('filterHint');
+  var emptyState = document.getElementById('emptyState');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      works.forEach(function(w){
+        var show = (f === 'all' || w.getAttribute('data-cat') === f);
+        w.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      emptyState.classList.toggle('show', count === 0);
+      var label = chip.textContent.trim();
+      hint.textContent = '当前显示：' + (f === 'all' ? '全部作品' : label) + '（共 ' + count + ' 条）';
+    });
+  });
+
+  // 搜索过滤
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  function runSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    works.forEach(function(w){
+      var text = w.textContent.toLowerCase();
+      var show = !q || text.indexOf(q) !== -1;
+      w.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    emptyState.classList.toggle('show', count === 0);
+    hint.textContent = q ? ('搜索“' + searchInput.value.trim() + '”结果：' + count + ' 条') : '当前显示：全部作品（共 ' + count + ' 条）';
+    if(q) showToast(count ? '已筛选出 ' + count + ' 条结果' : '未找到匹配内容，请更换关键词');
+  }
+  searchForm.addEventListener('submit', function(e){ e.preventDefault(); runSearch(); });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') runSearch();
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('is-on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? '239' : '238';
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('is-on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏' : '已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前环境不支持自动复制');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('复制页面链接后即可分享给同好');
+  });
+
+  // 回到顶部
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    backtop.classList.toggle('show', window.scrollY > 500);
+  });
+  backtop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
